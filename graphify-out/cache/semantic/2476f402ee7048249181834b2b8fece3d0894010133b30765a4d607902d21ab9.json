@@ -1,0 +1,1 @@
+{"nodes": [{"id": "config_validate_compileeventmatcher", "label": "compileEventMatcher", "file_type": "code", "source_file": "internal/hooks/config_validate.go", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

@@ -1,0 +1,1478 @@
+{
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/tui_cmd.go": {
+    "mtime": 1778045296.6568382,
+    "hash": "67161b12f7db1fe4358378dc8037dc10"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/create.go": {
+    "mtime": 1778529888.3607516,
+    "hash": "c736bd9b7128aa30c0a5f5a327624bc4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/list.go": {
+    "mtime": 1778529888.3630435,
+    "hash": "1fb1338ac871726ad61409b45cd94caf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/close.go": {
+    "mtime": 1778529888.360237,
+    "hash": "308e60053d96772d2a1403803368eed7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/purge_test.go": {
+    "mtime": 1778529888.363713,
+    "hash": "61526ef2c954c42df088becb9eeeb929"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_cutover_test.go": {
+    "mtime": 1778529888.3610091,
+    "hash": "de00ffeb97edfe32cc9fc540fc9a1c0d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/comment_test.go": {
+    "mtime": 1778529888.3605893,
+    "hash": "f77bd4911df95212b876e1e648e57628"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/tty.go": {
+    "mtime": 1777843879.1408403,
+    "hash": "ac0c207469398acf1aa7bdcdd3b18d6c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/comment.go": {
+    "mtime": 1778529888.3604803,
+    "hash": "2dc47f492d7e90e183f1a135e37ce756"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/jsonl_smoke_test.go": {
+    "mtime": 1778529888.3627095,
+    "hash": "03db175695479b6af37601eb5551b64b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/issue_ref_commands_test.go": {
+    "mtime": 1778529888.3626022,
+    "hash": "39bfd80c59e954e57bf30bb54cc57aa6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/tui_cmd_test.go": {
+    "mtime": 1778045296.6569543,
+    "hash": "b8d7b8fccf9c7d5160667b6dd17b4a6f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/beads_import.go": {
+    "mtime": 1778178956.5758638,
+    "hash": "e9041fa13ab532c6950f54a625483c4d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/show.go": {
+    "mtime": 1778529888.3647258,
+    "hash": "83a7882442c5d854543c85c59c1bd29e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/import.go": {
+    "mtime": 1778178956.5768526,
+    "hash": "2548c8e80e4797e9a404894d4181c7fc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/digest.go": {
+    "mtime": 1778529888.3615348,
+    "hash": "bc1253e434aabe3b1b99ac41f5ce6a80"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/events_test.go": {
+    "mtime": 1778529888.3622358,
+    "hash": "92ed5a7c79e078fa16a59e6b962c2e8f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/delete.go": {
+    "mtime": 1778529888.3611526,
+    "hash": "9161b6f076c98b71fcb67df6aeebfe46"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_reload_test.go": {
+    "mtime": 1777956803.8029377,
+    "hash": "ef493008e5672198e22faeb61e746c99"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/issue_ref_cli.go": {
+    "mtime": 1778529888.362495,
+    "hash": "cd2308e06d92a5e15f0678420415de11"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/init_test.go": {
+    "mtime": 1778313566.3428726,
+    "hash": "8fcd4f5bfe1c4459ea3cc5616c58493b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/export.go": {
+    "mtime": 1777986746.2831087,
+    "hash": "bfc2e151cdd9e9b7e53c38aca2806d1b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/label_test.go": {
+    "mtime": 1778529888.3629386,
+    "hash": "98b4e50a4f1a43cacfdcc85f7962f134"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/create_test.go": {
+    "mtime": 1778529888.3609135,
+    "hash": "364e45fad9199efb53856b2ee140b3b8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/purge.go": {
+    "mtime": 1778529888.3636065,
+    "hash": "81c8c24220eb6d030ccf73f715480a27"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/close_reopen_test.go": {
+    "mtime": 1778529888.3603585,
+    "hash": "343636e21331029eab2302913ab99fd2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/edit.go": {
+    "mtime": 1778529888.361781,
+    "hash": "bcc1587d02fb4c6ebdf15b7c2a8cd22f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_logs.go": {
+    "mtime": 1777986746.282997,
+    "hash": "6fd214e3261f6ee18a7443d3f7798c03"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_cmd.go": {
+    "mtime": 1777956803.80238,
+    "hash": "f8002acfa5d5073c5a75f099324136b0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/client.go": {
+    "mtime": 1778529888.3601103,
+    "hash": "806d743d9b1cb070cf31ad0bbfac4f5e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/events.go": {
+    "mtime": 1778529888.3621044,
+    "hash": "49540901a6d93b3afe94fc7de741863b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_cmd_test.go": {
+    "mtime": 1777956803.802507,
+    "hash": "1ad0943f75f67e54ac528af4fc99551a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/projects_test.go": {
+    "mtime": 1778529888.3634903,
+    "hash": "4893217369c5403652c1bbe289023ed2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/reopen.go": {
+    "mtime": 1777924736.012534,
+    "hash": "22624ff22feafc05a6c434dd604d02ab"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/health.go": {
+    "mtime": 1777843879.1386402,
+    "hash": "7f2d73044a112e5b25311132837dc79d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/search.go": {
+    "mtime": 1778529888.3644834,
+    "hash": "2a3cde5d9ae4454052f2fa619310daa4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/restore_test.go": {
+    "mtime": 1778529888.3643827,
+    "hash": "87579916eb4106a6c0be6649fecafdc8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/edit_test.go": {
+    "mtime": 1778529888.361963,
+    "hash": "7b29fece80d49c13120cf3fb3f247ccd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/search_test.go": {
+    "mtime": 1778529888.3645847,
+    "hash": "c161f62bcde33ada4037aebf70e2e758"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/import_test.go": {
+    "mtime": 1778313566.3426106,
+    "hash": "73731a85926e3137576115848ec8d0e9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/digest_test.go": {
+    "mtime": 1778529888.3616335,
+    "hash": "e44851bfe2db5ee311416b86e09ab798"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/priority_cli_test.go": {
+    "mtime": 1778529888.3632498,
+    "hash": "148bffa7605a5ef719b45b2b59bfc7de"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/label.go": {
+    "mtime": 1778529888.36284,
+    "hash": "072893a6a495f1551ba07533286f5136"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/assign.go": {
+    "mtime": 1778529888.359664,
+    "hash": "aba018762526c4e8a878e5bc99e88a95"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/export_test.go": {
+    "mtime": 1778313566.3424556,
+    "hash": "1410811f9287711d23d4d8ae518394d5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/ready_test.go": {
+    "mtime": 1778529888.3640695,
+    "hash": "d0efe8b5139941d8ea6eb15a42c39007"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/quickstart_test.go": {
+    "mtime": 1777956803.8049061,
+    "hash": "1c028c9997b2fc230ffcff35bf5da9e2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/hooks_resolvers.go": {
+    "mtime": 1778529888.3623643,
+    "hash": "3236b5af45d6889301cd84295846297e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/whoami.go": {
+    "mtime": 1777843879.1410391,
+    "hash": "c4db0b3415c6f60557542b2a0c2c9952"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/helpers_test.go": {
+    "mtime": 1778178956.5767565,
+    "hash": "29b3b0f4f67cf7d47002a2fb96271dd5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/refflag_test.go": {
+    "mtime": 1778529888.3641934,
+    "hash": "321e00d4915b1c53369c51648f26797b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/ready.go": {
+    "mtime": 1778529888.3639567,
+    "hash": "e1c206882d05c90c41098299a133067d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_logs_test.go": {
+    "mtime": 1777956803.8027315,
+    "hash": "ffbde432ebfd69b82e6328ffe9f4922e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/diagnostic_test.go": {
+    "mtime": 1778529888.3613808,
+    "hash": "6621013dfe3636b770af867bbabf3532"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/refflag.go": {
+    "mtime": 1778529888.3641315,
+    "hash": "a7f3565409dc1796838972c2722bc77f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/show_test.go": {
+    "mtime": 1778529888.3648274,
+    "hash": "e73bd098b75c1322174df95b6091bbc3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/quickstart.go": {
+    "mtime": 1778529888.3638391,
+    "hash": "451b1f2234dfa6c23c463f8f4b5ced8b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/client_test.go": {
+    "mtime": 1777956803.8017485,
+    "hash": "b0c8e2c73fdb90b4acec8cb382b68229"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/delete_test.go": {
+    "mtime": 1778529888.3612761,
+    "hash": "0444b57271e8aeb611841889d2dabeec"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/helpers.go": {
+    "mtime": 1778178956.5765603,
+    "hash": "7793d24d31604fda9b6107151af2a1c8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/restore.go": {
+    "mtime": 1778529888.3642888,
+    "hash": "d7df92e5d8718d0e89d6664d476cd6d8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/testhelpers_test.go": {
+    "mtime": 1778529888.364944,
+    "hash": "9fe7a3e6a5287166fa46718999c51d03"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/beads_import_test.go": {
+    "mtime": 1778529888.3599617,
+    "hash": "96d0212d5766f9183d5b12fe04f26e31"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/assign_test.go": {
+    "mtime": 1778529888.3597794,
+    "hash": "cf074587f5e5fb120b4697f846c60482"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/init.go": {
+    "mtime": 1778313566.3427281,
+    "hash": "9484089f70f8e9dcd17fb01b69196437"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/projects.go": {
+    "mtime": 1778529888.3633795,
+    "hash": "44814dc9a18a8785f8f1d2ffe4a8bf3c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/main.go": {
+    "mtime": 1778313566.3432446,
+    "hash": "71463dcc4c6267b8de39fda8fa7abe0a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_reload_loop_test.go": {
+    "mtime": 1777956803.8028398,
+    "hash": "a23ef2083da890dd890fd419ccfe929c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/flag_types.go": {
+    "mtime": 1778313566.3425188,
+    "hash": "5f1cbe4adb96414ac818602a78facc90"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/list_test.go": {
+    "mtime": 1778529888.363142,
+    "hash": "e9d1e49c10197663b5c176b91f043d46"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/daemon_reload_loop.go": {
+    "mtime": 1777843879.1378293,
+    "hash": "7818f45dccfcd306036cc522b593e135"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/cmd/kata/main_test.go": {
+    "mtime": 1778313566.3433847,
+    "hash": "3aa32f3788525deb3461d4eb5aad9c6c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/paths.go": {
+    "mtime": 1777956803.8061194,
+    "hash": "48498f9d55025e72507c1dab0c13c5c6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/daemon_config.go": {
+    "mtime": 1778045296.6570728,
+    "hash": "fc3d154e5503b81592126c76f3510543"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/project_identity_test.go": {
+    "mtime": 1778313566.346506,
+    "hash": "9c52aa394a68522a379df996c6f22065"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/project_config.go": {
+    "mtime": 1778313566.3460622,
+    "hash": "fe0d3cf753b348454d66af980aeaef36"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/local_config.go": {
+    "mtime": 1778313566.3457906,
+    "hash": "a23d03ff853b12b900b7324f9ee6bae6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/project_identity.go": {
+    "mtime": 1778313566.34637,
+    "hash": "45fe2d90c83cc6dd63adee1324621c01"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/project_config_test.go": {
+    "mtime": 1778313566.3462377,
+    "hash": "e074b369832de0cc7909d5351b40f011"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/paths_test.go": {
+    "mtime": 1777956803.806205,
+    "hash": "d3782ba30ac81236940188ed86083cd6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/local_config_test.go": {
+    "mtime": 1778313566.345886,
+    "hash": "435c3b71f34d7415413bb62a08ada6df"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/config/daemon_config_test.go": {
+    "mtime": 1778045296.657193,
+    "hash": "df3985faf7a1c52995572f414ffb0858"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/mouse_test.go": {
+    "mtime": 1778529888.379541,
+    "hash": "5110f8b9521fb8d2f07480ce30e0decd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/theme.go": {
+    "mtime": 1778045296.6602645,
+    "hash": "6f0465c53c05bb6965f5af657d1d93f3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/sanitize_test.go": {
+    "mtime": 1778529888.380249,
+    "hash": "f11f3b4a065c5509633520c2607e793e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/version.go": {
+    "mtime": 1777924736.03276,
+    "hash": "20c163fcb1f24cb1595255610c099dfc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/projects_view_render.go": {
+    "mtime": 1778313566.3572836,
+    "hash": "b0384983842d58005f3034efce44605c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/list.go": {
+    "mtime": 1778529888.3783813,
+    "hash": "f3a08c803a0f4c91419cf96dd1ce9d52"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/footer_hints.go": {
+    "mtime": 1778313566.3558922,
+    "hash": "daeea0b74d417d1ae96a70d0cacec51d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/list_render_test.go": {
+    "mtime": 1778529888.3789005,
+    "hash": "c5cad362ef237fdb47d287ad3e919879"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_document_test.go": {
+    "mtime": 1778529888.3754706,
+    "hash": "fbe88de22d19419de9ac1e4f8d0425fa"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/scope_test.go": {
+    "mtime": 1777956803.8184743,
+    "hash": "0ccf0025e30d46772364f5ae8eb11b74"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/run.go": {
+    "mtime": 1778313566.3575268,
+    "hash": "ddd79eb8a9a6bd23f00b33ffe6a543d9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/cache_test.go": {
+    "mtime": 1778529888.3747103,
+    "hash": "f5639838c99d8febf37b5f0ad688a4a4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_test.go": {
+    "mtime": 1778529888.376786,
+    "hash": "d50b4d9061adbd57f009e700cc643fa0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/new_issue_form_test.go": {
+    "mtime": 1778529888.379777,
+    "hash": "1c997c46a62497dc18c48dc1ed480707"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_event.go": {
+    "mtime": 1778529888.375633,
+    "hash": "2ae111ebac1d0832f906b18fadceee01"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/suggest_render_test.go": {
+    "mtime": 1778529888.3810554,
+    "hash": "ddf0e9047156ac8c537dd456317b7bc6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/label_prompt_test.go": {
+    "mtime": 1778529888.3781357,
+    "hash": "243b2f0c8cec9c79b6791b30a3cf35a0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/keymap.go": {
+    "mtime": 1778313566.3563428,
+    "hash": "28e680f286ef1ef0f37828f2dbac2c2a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/form_test.go": {
+    "mtime": 1778529888.377452,
+    "hash": "20a8c33dec56bd8b4113c80b8099c922"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_mutation_test.go": {
+    "mtime": 1778529888.3761442,
+    "hash": "07d8674b4f1388ea5f6d72434eeb4bb0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/projects_view_test.go": {
+    "mtime": 1778529888.379918,
+    "hash": "eca2b362f9acaab28eb216ebad3598e8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_fetch.go": {
+    "mtime": 1778529888.375858,
+    "hash": "c3f54e6052584336216f0a2ff912d7ee"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/quit_modal.go": {
+    "mtime": 1777843879.1609664,
+    "hash": "cb80b73ae4495e62c47d3fde52038eec"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/cache.go": {
+    "mtime": 1777843879.1566076,
+    "hash": "68008c6ea2d45b63109e7093b39dfa89"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/split_test.go": {
+    "mtime": 1778529888.3806255,
+    "hash": "638df97a2afa94b1e717447df06e92f8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/client.go": {
+    "mtime": 1778529888.374867,
+    "hash": "022294a8a625454ec1ca5ea130fb9d85"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/label_cache_test.go": {
+    "mtime": 1778529888.3780127,
+    "hash": "2b0db4b3d23b9c8b3f3c5db685f6a4d2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/layout.go": {
+    "mtime": 1778089659.0553179,
+    "hash": "fa26f20b50817b46dba4dcfb55c4d6cd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_tabs.go": {
+    "mtime": 1778529888.376572,
+    "hash": "b1807d29939318d88f1bd62151e3e76d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/events_sse_parse.go": {
+    "mtime": 1778529888.3770862,
+    "hash": "ca288a916cae3ab27bc5a3327177b05a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_mutation.go": {
+    "mtime": 1778529888.3760085,
+    "hash": "bc2a602e4fc684a23a55917542f122c8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/filter_form_test.go": {
+    "mtime": 1778529888.377212,
+    "hash": "61a410e7a89c58893be7c9458faac45a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/mouse.go": {
+    "mtime": 1778089659.0558782,
+    "hash": "32e50e5fda8bfd85c66bef0b9a1068ec"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/split_render.go": {
+    "mtime": 1778089659.0562143,
+    "hash": "bbc98b7379a7ba72c3a8035bbb89cd27"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/sse_update_test.go": {
+    "mtime": 1778529888.3809288,
+    "hash": "c868376dc5b7251ab7c1996275bfbf05"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/scenarios_test.go": {
+    "mtime": 1778529888.3803651,
+    "hash": "63fcb7488a78a5833986e49c31877e60"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/snapshot_test.go": {
+    "mtime": 1778529888.380493,
+    "hash": "9f658fc4bf8665c04cf042ce6ab97cde"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/run_test.go": {
+    "mtime": 1778313566.3577015,
+    "hash": "e7e2ec76bc8096e831c531fbc3e3ea5c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/messages.go": {
+    "mtime": 1778529888.3791592,
+    "hash": "558140e3d2a8c7aa609d13d18db23dd7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/edge_test.go": {
+    "mtime": 1778529888.3769357,
+    "hash": "a8ee2cabac711554821b54a91e84bcbd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/footer_hints_test.go": {
+    "mtime": 1778529888.3773491,
+    "hash": "8e0bd7a3775f67f597691e1836c9e14f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/input.go": {
+    "mtime": 1778529888.3778799,
+    "hash": "12f1ace58cb2d75c6ade83c65ce65f7e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/inputs_render.go": {
+    "mtime": 1777986746.2857058,
+    "hash": "75e4597427268900453ec014c24a1f41"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail.go": {
+    "mtime": 1778529888.3753247,
+    "hash": "a649310699abf61c5372002af414d70d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/projects_view.go": {
+    "mtime": 1778313566.35711,
+    "hash": "bce4670ecc5bc14148ce56e38ae139d2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/markdown_render.go": {
+    "mtime": 1777843879.1602614,
+    "hash": "838ba69b2b1eeda0fbebc0a4fc42377e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/projects_view_smoke_test.go": {
+    "mtime": 1777956803.8177958,
+    "hash": "96905b62dfb56a6ba39a995c7d747d08"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/queue_rows_test.go": {
+    "mtime": 1778529888.380138,
+    "hash": "613cba2e53aeff4d26476674565cecd6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/api.go": {
+    "mtime": 1777986746.2849233,
+    "hash": "dc6e4d58c0a0f958ff05a56dd0799f17"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/list_render.go": {
+    "mtime": 1778529888.378662,
+    "hash": "3925249c9a4a41d945095de90efd9ec5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/layout_test.go": {
+    "mtime": 1778529888.3782551,
+    "hash": "d11a11a9664e8357daaa1761af163bad"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/helpers_test.go": {
+    "mtime": 1778529888.3777392,
+    "hash": "36e1a4ad795f360a90269be858e38d45"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/model.go": {
+    "mtime": 1778529888.3794253,
+    "hash": "690a58b3aa66ff7ca595fd61178c73ac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/narrow_terminal_test.go": {
+    "mtime": 1778529888.3796582,
+    "hash": "e5117b8be83dbc45027fe133fb7b340b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/tools_test.go": {
+    "mtime": 1777843879.1651177,
+    "hash": "d6f32c8abbcb5058853ddf6867128dc3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/queue_rows.go": {
+    "mtime": 1778529888.3800342,
+    "hash": "8c0112ed56cd4628986ef73b76797ece"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_redesign_test.go": {
+    "mtime": 1778529888.3762972,
+    "hash": "10bf70223670c67d17bcfc375843b9f5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/events_sse.go": {
+    "mtime": 1778028822.839574,
+    "hash": "c129740aea833cf7afd085d927e79101"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/client_types.go": {
+    "mtime": 1778529888.375177,
+    "hash": "8d6d37b5b5e831728743e78fdea3e7d5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/help_test.go": {
+    "mtime": 1778529888.3775918,
+    "hash": "569dd708c4484db828559bbd3c24f19e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/suggest_render.go": {
+    "mtime": 1777843879.1621451,
+    "hash": "443bf1fed6e3cd3b39e65d74bac5c0b5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/label_cache.go": {
+    "mtime": 1777986746.2858586,
+    "hash": "2a70145d170e2f1b87c4a8b95548f71e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/client_test.go": {
+    "mtime": 1778529888.3750126,
+    "hash": "cae0e8a9b26d774f20d74ea44fb58cca"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/scope.go": {
+    "mtime": 1777948102.6706338,
+    "hash": "44b3077873d01ffb2e88c15912016e7b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/sanitize.go": {
+    "mtime": 1777843879.1611898,
+    "hash": "97d5d987a5edf247aada0345cab8eae3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/sse_test.go": {
+    "mtime": 1778529888.3807607,
+    "hash": "6ed9f4c6b757fc316c78ad95ad1e6c91"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/help.go": {
+    "mtime": 1778178956.584942,
+    "hash": "09ce987d04266759e8b73de18f8bf524"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_render.go": {
+    "mtime": 1778529888.3764248,
+    "hash": "3e072234f11cb06f8b43308d70c83a34"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/list_filter_test.go": {
+    "mtime": 1778529888.37852,
+    "hash": "4379dfc402ab42e44ce13d0444413459"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/detail_event_links_changed_test.go": {
+    "mtime": 1778529888.3757474,
+    "hash": "30c57d6851ab8d4077c994c94a78cce3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/theme_test.go": {
+    "mtime": 1777956803.819267,
+    "hash": "3b067c0d97ca0b9c4c003676865b91a2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/editor.go": {
+    "mtime": 1777843879.158195,
+    "hash": "08627ab4e8550fb81894d18ccb71787f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/list_test.go": {
+    "mtime": 1778529888.3790185,
+    "hash": "71c0170124ab10c696d5b256d7ae8849"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/uid/uid_test.go": {
+    "mtime": 1777956803.8193557,
+    "hash": "dd866b140bbc7c2d8fe24e652a0d2f06"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/uid/uid.go": {
+    "mtime": 1778529888.3844683,
+    "hash": "e954072143f2ce7c88fdb65cf2b1e04b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/similarity/similarity.go": {
+    "mtime": 1777843879.1534503,
+    "hash": "4286458ec5a1628317c4878761fe874b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/similarity/similarity_test.go": {
+    "mtime": 1777956803.8143384,
+    "hash": "94bf3c5849bbcc92169970430af4a70a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/testenv/testenv_test.go": {
+    "mtime": 1777956803.814567,
+    "hash": "9fcf4e368886ee29840f4a7a42599e58"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/testenv/testenv.go": {
+    "mtime": 1777956803.8144774,
+    "hash": "3862ddc5ec458d830cdd4641ba997742"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/server_internal_test.go": {
+    "mtime": 1777956803.8093655,
+    "hash": "eae311d63fb37fcdeaf58806a3325a3f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_search_test.go": {
+    "mtime": 1777956803.809076,
+    "hash": "bcf43707ed96b91fd8873b386a208774"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_search.go": {
+    "mtime": 1777948102.6644433,
+    "hash": "0013d8c5fcf679ecdb46be0a246baac6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_priority_test.go": {
+    "mtime": 1778178956.5788345,
+    "hash": "13061035b7c650a28d73737ddf443090"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_digest_test.go": {
+    "mtime": 1778529888.3668983,
+    "hash": "9942fd7d90adb5cce21b3b5706d690f2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_priority.go": {
+    "mtime": 1778529888.3682995,
+    "hash": "d36e534fc212617e7ae8236990009f13"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/server.go": {
+    "mtime": 1778178956.5793192,
+    "hash": "5881b1abcb9a8b0020d70586d697e120"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/namespace_test.go": {
+    "mtime": 1777956803.8091874,
+    "hash": "c7aded777bf4ffae100ad874e9946bdc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_ready.go": {
+    "mtime": 1777948102.66433,
+    "hash": "bec3a02bd68207464704ed53e6be747a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/endpoint_listen_unix.go": {
+    "mtime": 1778089659.0528228,
+    "hash": "2ee408020be360d1a0f6ef0f01486c47"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_actions.go": {
+    "mtime": 1778529888.3660877,
+    "hash": "7ed84756d9d31ce7019d7cea3d306eba"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/broadcaster.go": {
+    "mtime": 1777843879.145967,
+    "hash": "91d28000512249e11be756449bb765a8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/runtime.go": {
+    "mtime": 1777924736.0182028,
+    "hash": "f360e5f275e13ed3d791b2c4307c7967"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_destructive.go": {
+    "mtime": 1778529888.3664527,
+    "hash": "be3eb55d3faad5abd693770a14bca05f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_imports.go": {
+    "mtime": 1778178956.5783715,
+    "hash": "e2458b0ca77c6a68dfa8c31637d6cc41"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_instance_test.go": {
+    "mtime": 1777956803.8081179,
+    "hash": "7042c7098d647b2cc41f49a74947e5ac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_instance.go": {
+    "mtime": 1777924736.0171072,
+    "hash": "dc6289b19582ae5fa0f79bbc9001b635"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_imports_test.go": {
+    "mtime": 1778529888.3673475,
+    "hash": "e422ab862fb071101a29508026c51922"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_health_test.go": {
+    "mtime": 1777956803.807932,
+    "hash": "497b317836b5d1357ff14de4ed13ecd0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_projects.go": {
+    "mtime": 1778529888.3684387,
+    "hash": "3186cdb7f8c0b01e30fb6385ea9ca62b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/resolver.go": {
+    "mtime": 1778529888.3688498,
+    "hash": "debf64b75f6d7a9ea2a2a6f9ccd239de"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/broadcaster_test.go": {
+    "mtime": 1777956803.8068845,
+    "hash": "77f6b7d7a118002997cd4fda366b0ac2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_ownership_test.go": {
+    "mtime": 1777956803.8085535,
+    "hash": "b8a0e95690c3ebc92145604d2f451740"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_comments.go": {
+    "mtime": 1778529888.3663423,
+    "hash": "6092f37ffdd551773f80d9736339b04d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_labels.go": {
+    "mtime": 1778529888.3678672,
+    "hash": "4e29d9147fe45baa3d4235e6ccb2c80c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_destructive_test.go": {
+    "mtime": 1778529888.3665779,
+    "hash": "14c9574fdcd813143b70f3d5c0d7e8b0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_events_test.go": {
+    "mtime": 1778529888.3671985,
+    "hash": "0b428c9def9d19d339477ad142f7da8a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/broadcaster_race_test.go": {
+    "mtime": 1777956803.8067935,
+    "hash": "c13c65896e5b38113a11a875fde3ccff"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/endpoint.go": {
+    "mtime": 1778089659.0527353,
+    "hash": "b1bb44bc81d9ba3e4e41e86235b52874"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_projects_test.go": {
+    "mtime": 1778529888.3686209,
+    "hash": "cf1873f8de553cd432f290c1dd5f5d0e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_issues.go": {
+    "mtime": 1778529888.367501,
+    "hash": "8b18d228e910b826d2956ae006715cc6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_digest.go": {
+    "mtime": 1778529888.366714,
+    "hash": "bbfbb45b16461c2019558a53bd43b91a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_labels_test.go": {
+    "mtime": 1777956803.8083415,
+    "hash": "f2a28326a7b937fd7bc139b0ec1bf016"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_links.go": {
+    "mtime": 1778529888.367982,
+    "hash": "0b058d1ff2a0423301ae819ea6cdaa4c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_ownership.go": {
+    "mtime": 1778529888.3682003,
+    "hash": "afd61f9abbbdcd83e93f7d3be61e121f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_archived_project_test.go": {
+    "mtime": 1778529888.3662384,
+    "hash": "af7f614d882212fd15acd8cc6fc16f96"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/runtime_test.go": {
+    "mtime": 1777956803.8092813,
+    "hash": "a66ac862abe314c4585cfa9b61601d08"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_issues_test.go": {
+    "mtime": 1778529888.3676999,
+    "hash": "7f9770e36b62e0727eb974374a5c9d64"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/testhelpers_test.go": {
+    "mtime": 1778529888.3689775,
+    "hash": "f6007c5fb109e28724cdf496cdf15566"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_hooks_integration_test.go": {
+    "mtime": 1777956803.8080306,
+    "hash": "c46358f59d7c905942f22cf18f9a37a7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_ready_test.go": {
+    "mtime": 1778529888.3687508,
+    "hash": "0b01706b03e3b641430e23699fb39f94"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/endpoint_test.go": {
+    "mtime": 1778089659.0530982,
+    "hash": "34f8b1f7123086a41ef52b62e4760e40"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/namespace.go": {
+    "mtime": 1777843879.1485116,
+    "hash": "a22add815d4cb8280845a9e90a206bac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/envhelpers_test.go": {
+    "mtime": 1778529888.3659515,
+    "hash": "f0193d8123ac15db3900e1cbecfe42c4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/server_test.go": {
+    "mtime": 1777956803.809447,
+    "hash": "e677d8a60f8042b0873422f9afccd46f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_comments_test.go": {
+    "mtime": 1777956803.8074267,
+    "hash": "146addbcf59c8ea8407bff01216cc148"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/endpoint_listen_windows.go": {
+    "mtime": 1778089659.0529265,
+    "hash": "652710566ccd984e616e4e11b977b3b5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_health.go": {
+    "mtime": 1777924736.0169747,
+    "hash": "dd8ae51cfec76fded2ef64ad0d12f5cc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_links_test.go": {
+    "mtime": 1778529888.3681135,
+    "hash": "3b9a4e21ffe6143eb0dfd62e63b219e4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemon/handlers_events.go": {
+    "mtime": 1778529888.367046,
+    "hash": "5e8c39e0f49fe96fc30d65627725c98f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/version/version.go": {
+    "mtime": 1777986746.2865932,
+    "hash": "c0fcba2b920f87d6894ec85eaad07968"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/version/version_test.go": {
+    "mtime": 1777986746.2866983,
+    "hash": "2a84691ab05452294d329d352b297003"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/decoder_test.go": {
+    "mtime": 1777956803.813152,
+    "hash": "bd6369942aff0d6f657ccd631b2d9ea8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/fixtures_test.go": {
+    "mtime": 1778529888.3737571,
+    "hash": "580be9ce069f227f1b55aa1ed4a9a570"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/import_mappings_test.go": {
+    "mtime": 1778529888.3741,
+    "hash": "b5315ea5f95a42f44bfbc6912391a428"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/decoder.go": {
+    "mtime": 1777924736.022182,
+    "hash": "19c962209236d2f9f00d4a701312bec9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/import.go": {
+    "mtime": 1778529888.3739421,
+    "hash": "35ba28760cf351d631ca2e8c8ac69401"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/encoder.go": {
+    "mtime": 1777924736.022304,
+    "hash": "d94e496be328e1d7e503facda66bbbd1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/types.go": {
+    "mtime": 1778178956.583081,
+    "hash": "d7841655ca715db7c02bd38c4156c54d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/export.go": {
+    "mtime": 1778529888.3734643,
+    "hash": "a7f1c6b125d32c8962b28b44e29f7482"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/roundtrip_test.go": {
+    "mtime": 1778529888.3743863,
+    "hash": "8c4df31694028a126f8974e0b03c3d3a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/cutover.go": {
+    "mtime": 1777986746.2844105,
+    "hash": "77ea53fd6fc8b8c18319edd89be5d5ce"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/cutover_test.go": {
+    "mtime": 1778313566.3528557,
+    "hash": "67c9e3bbb009182ce678a9f8f8d10c8b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/import_test.go": {
+    "mtime": 1778529888.3742383,
+    "hash": "f9296ac4229f4a6c78536be21a6276c1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/cutover_v4_test.go": {
+    "mtime": 1778313566.3529534,
+    "hash": "fb11c135012c5f635d61a6aced1c1e4d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/identity_v3_test.go": {
+    "mtime": 1778313566.3535588,
+    "hash": "61965049c862a4716f7ba460036a9386"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/export_test.go": {
+    "mtime": 1778529888.3736176,
+    "hash": "d5bd82bb8addd9ab6e569e83f314116e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/failure_test.go": {
+    "mtime": 1777956803.8133905,
+    "hash": "52d33910aa963542fff2cfa9187e6300"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/cutover_v7_test.go": {
+    "mtime": 1778529888.3733172,
+    "hash": "9fd9f51183c57305daa67b094988e342"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/cutover_v7.go": {
+    "mtime": 1778529888.3732235,
+    "hash": "836cf01f38372b56b786fecb51ec2c18"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/priority_test.go": {
+    "mtime": 1778313566.354114,
+    "hash": "897aa0dc77be3ce74eb0f45bd4c3f587"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/testdata/legacy_v3.sql": {
+    "mtime": 1777956803.8141932,
+    "hash": "e14f2114c25d5b18dc3f558fedaf3fae"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/testdata/legacy_v2.sql": {
+    "mtime": 1777956803.814102,
+    "hash": "f0529f7aae3595fd0c48bf3a447ad774"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/jsonl/testdata/legacy_v1.sql": {
+    "mtime": 1777956803.8140118,
+    "hash": "cf7ce71812fe213decc994f7ce12c47e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/config.go": {
+    "mtime": 1778529888.3727238,
+    "hash": "ea9f741aa9c2f4c9a16e88a287bb08e6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/runner.go": {
+    "mtime": 1778529888.3731086,
+    "hash": "3a29e3520315ac5e57394b511540e486"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/dispatcher_test.go": {
+    "mtime": 1778313566.3522334,
+    "hash": "e5ea2a7fe2b512362463803832867063"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/dispatcher.go": {
+    "mtime": 1777843879.15205,
+    "hash": "e784f028a9f4b89f8474f341f47481d3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/payload_test.go": {
+    "mtime": 1778529888.372966,
+    "hash": "c06915d42c05c141bde72a9eedb933dd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/runs_test.go": {
+    "mtime": 1777956803.812864,
+    "hash": "2838ed83f7554c29907d9b35da795a05"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/runner_unix_test.go": {
+    "mtime": 1777956803.8127704,
+    "hash": "355a311401f790e7cf7230a4f8be7151"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/config_validate.go": {
+    "mtime": 1778313566.352113,
+    "hash": "ef05bc873e8356570b3570b78aeeb0a6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/prune.go": {
+    "mtime": 1777843879.1528013,
+    "hash": "df99c326d50ada0e450d4939e7236529"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/prune_test.go": {
+    "mtime": 1777956803.812514,
+    "hash": "4536807466325e6a630cfa1df061de5e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/proc_windows.go": {
+    "mtime": 1777843879.1527164,
+    "hash": "3d0027c4675fe7f67b32fe73b17adfac"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/payload.go": {
+    "mtime": 1778529888.3728416,
+    "hash": "d584cf36f64309d46724fbe0a72b7eea"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/runner_test.go": {
+    "mtime": 1777956803.8126647,
+    "hash": "aa1c333f8cbd227d655ae83e2f975f64"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/proc_unix.go": {
+    "mtime": 1777843879.1526525,
+    "hash": "fdd66a05d6fd18f4000a9584c21ffc22"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/config_test.go": {
+    "mtime": 1778313566.3519373,
+    "hash": "580450a8491351959934a7c2db81c07c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/hookprobe_helper_test.go": {
+    "mtime": 1777956803.8122587,
+    "hash": "453e6ee69ffbc54acbd12518de7706ee"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/runs.go": {
+    "mtime": 1777843879.1532352,
+    "hash": "8995637da74266c5c9c380d2903a5273"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/hookprobe/proc_windows.go": {
+    "mtime": 1777843879.1523619,
+    "hash": "0940a09fd3f552d98193ac9f4f75edf5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/hookprobe/proc_unix.go": {
+    "mtime": 1777843879.1523008,
+    "hash": "433629bf0b1a76f3cc58daa435c24266"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/hooks/hookprobe/main.go": {
+    "mtime": 1777843879.1522458,
+    "hash": "5e077f7fe9e59f8be28b88a447b2ceb7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/textsafe/textsafe_test.go": {
+    "mtime": 1777956803.8147695,
+    "hash": "38d5eecc2b026554f67d758bbd46b4de"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/textsafe/textsafe.go": {
+    "mtime": 1777843879.1538105,
+    "hash": "518e1579b67cf0790fc795968ebef4c1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/testfix/testfix.go": {
+    "mtime": 1778313566.3542385,
+    "hash": "98f27bb8a7aebd40bd07d77cf676ce54"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_events_test.go": {
+    "mtime": 1778313566.3495512,
+    "hash": "238bb771170ac53a672fabb4c5f0d485"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_priority_test.go": {
+    "mtime": 1778529888.3714426,
+    "hash": "a142d7aef63f2665a43e3cf9d1dba7c9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_labels_test.go": {
+    "mtime": 1777956803.8110352,
+    "hash": "e864dc89a2968eb9b0b85fa87459abc6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/import_mappings_test.go": {
+    "mtime": 1778178956.5799606,
+    "hash": "7b2b7b37e105daef8d550e9c29d30599"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/instance_uid_test.go": {
+    "mtime": 1778529888.3696284,
+    "hash": "a82db6f2db64b9d586ff5c326f1e236c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_short_id.go": {
+    "mtime": 1778529888.3721566,
+    "hash": "3665abb8b5312d76c1d302285236ff86"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/db.go": {
+    "mtime": 1778529888.3691359,
+    "hash": "0ac0c0a4182bb4d21990433533d96e61"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_projects_remove.go": {
+    "mtime": 1778313566.351012,
+    "hash": "9a2b1e846c83852b40dca6dbdb7045d8"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/lock_retry_test.go": {
+    "mtime": 1778313566.34846,
+    "hash": "1c524e9013c772cdc504e2f736ebbc26"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_labels_by_issues_test.go": {
+    "mtime": 1778313566.3504295,
+    "hash": "61b58931fb8ce0867f02f75a668c1219"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_owner_test.go": {
+    "mtime": 1777956803.8112319,
+    "hash": "43556124311b1da194d4cea94b03a6d4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/schema_completeness_test.go": {
+    "mtime": 1778178956.5818071,
+    "hash": "c4c2c881a621cb2d8966ce3d4e88ea6a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/db_test.go": {
+    "mtime": 1778529888.3692412,
+    "hash": "039fb4357229b129784e1e6e30a97579"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/schema.sql": {
+    "mtime": 1778529888.3722625,
+    "hash": "decac304e0368ba8848f27420670fb13"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/types_test.go": {
+    "mtime": 1778529888.3725767,
+    "hash": "a25a7497442ad7f3ff668220cad12936"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/imports.go": {
+    "mtime": 1778529888.3693562,
+    "hash": "669d28fae31fd1b2d4bdb9b85e4dd932"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/types.go": {
+    "mtime": 1778529888.3725166,
+    "hash": "52fe541f740fecf7fecff303fdd8a963"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_search.go": {
+    "mtime": 1778529888.371934,
+    "hash": "6996992d964236fc614ee8db81365b9c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_idempotency_test.go": {
+    "mtime": 1778529888.3707108,
+    "hash": "f97f5f49f9f8497abccf378760ac62ab"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_idempotency.go": {
+    "mtime": 1778529888.3705661,
+    "hash": "f8967d935790f93df480fd9893f34b1c"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_projects_remove_test.go": {
+    "mtime": 1778313566.351144,
+    "hash": "80b9f6b14a2c267be68a2bef79d41de9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_create_initial_test.go": {
+    "mtime": 1778529888.3699517,
+    "hash": "feb0fa3a3827f242e7d15b2274c50e24"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/import_mappings.go": {
+    "mtime": 1778178956.5798748,
+    "hash": "e713819d16987b34f35970ee80783ba1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_labels_by_issues.go": {
+    "mtime": 1778178956.5809073,
+    "hash": "5406c716fb8931a65cf29ae327374144"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_issues_test.go": {
+    "mtime": 1778529888.3708317,
+    "hash": "e71d1f9eec489643c8775810eb2dd85a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/lock_retry.go": {
+    "mtime": 1778313566.348394,
+    "hash": "b8f25912b4539a0268c941d9e5aa38c5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries.go": {
+    "mtime": 1778529888.3697865,
+    "hash": "8cb335ab655d8e7015a6b13473ea420e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_hooks.go": {
+    "mtime": 1777843879.1503265,
+    "hash": "2d39cc1936692d5dd9751fc7b95e4e10"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_priority.go": {
+    "mtime": 1778529888.3713102,
+    "hash": "d1999bf02b3b7761af17e561c2fcf891"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_search_test.go": {
+    "mtime": 1778529888.37206,
+    "hash": "7e0178a68fd89bdc8b2125932fa05e94"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_ready_test.go": {
+    "mtime": 1778529888.3718112,
+    "hash": "8c21f2f9e12f97ba37f8586b63ecfa0f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_links_test.go": {
+    "mtime": 1778529888.3712099,
+    "hash": "b60628e89239cfb06519006eaa59b5ec"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_projects_test.go": {
+    "mtime": 1778529888.3717072,
+    "hash": "ba38e80e04d4f1db79e030b306e56e1d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_events.go": {
+    "mtime": 1778529888.3704426,
+    "hash": "202b5cbdbf44cc9297ca70811009f9d9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_edit_atomic.go": {
+    "mtime": 1778529888.3703127,
+    "hash": "8e5d51e4c12f41c21414ca3dbbbea4ae"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_projects_merge.go": {
+    "mtime": 1778529888.3715777,
+    "hash": "99de11b4f67ee5823b6826c0cc5e0aa6"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/testhelpers_test.go": {
+    "mtime": 1778529888.3724022,
+    "hash": "5e62a69332dc0a92771b6d3aa2e2df33"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_labels.go": {
+    "mtime": 1778529888.3709602,
+    "hash": "d7d6b4ab617f0887dfed5d7add9e431a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_links.go": {
+    "mtime": 1778529888.3710861,
+    "hash": "c7f9561de7fcb0d1241159903a8556b0"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_delete.go": {
+    "mtime": 1778529888.3700624,
+    "hash": "b3b63721eb707915fafdc6b1cfc3f6dc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/imports_test.go": {
+    "mtime": 1778529888.3694773,
+    "hash": "039e2b0b45fb95d1a899e020493b95fd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/db/queries_delete_test.go": {
+    "mtime": 1778529888.3701868,
+    "hash": "c36eaed6aeabc6d6497949be6fe53684"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/error_format_test.go": {
+    "mtime": 1777956803.805668,
+    "hash": "5c7b52fb9ebf116690ccf81883f2904d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/errors_test.go": {
+    "mtime": 1777843879.1451614,
+    "hash": "2213537f2a555baaa79c2bd2b9df9ddc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/types_test.go": {
+    "mtime": 1778529888.3658288,
+    "hash": "621ea9e3a1569484de7595bd305084f7"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/types.go": {
+    "mtime": 1778529888.3657193,
+    "hash": "02b393e5abc1af546d3bf30e58973241"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/events.go": {
+    "mtime": 1778529888.3655913,
+    "hash": "78bb51e3c8a8c5c55791fecbd1bbf977"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/errors_wire_test.go": {
+    "mtime": 1777843879.1452467,
+    "hash": "37165976fe6e073d232bc79f1702cdaf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/api/errors.go": {
+    "mtime": 1777843879.1450987,
+    "hash": "29d7f2dd3f9cb4307ad3f6ad0129ab53"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/shortid/shortid.go": {
+    "mtime": 1778529888.3744986,
+    "hash": "1bc7c6dc193aae63acf8fc6f5cb1963d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/shortid/shortid_test.go": {
+    "mtime": 1778529888.374579,
+    "hash": "efe71d0c030c0a8471ecb7b13bb6a439"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/ensure_test.go": {
+    "mtime": 1777956803.8098557,
+    "hash": "420c5ef30987e39758db205a02ca3af3"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/client.go": {
+    "mtime": 1777924736.0186021,
+    "hash": "377f305cdcfcb4709f7d33045415f3e9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/remote.go": {
+    "mtime": 1778028822.8391721,
+    "hash": "d2580bb6aaa7bbc8b24dc17731bf008a"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/ensure.go": {
+    "mtime": 1777956803.80972,
+    "hash": "98575ac173556cb3d34acc51b6063c03"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/remote_test.go": {
+    "mtime": 1778028822.839351,
+    "hash": "c295aa95b2b21f1da5765358e2e7dc64"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/detach_unix.go": {
+    "mtime": 1777843879.1492693,
+    "hash": "7caa1d65ada611eca9deddac8dd9ffce"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/daemonclient/detach_windows.go": {
+    "mtime": 1777843879.14933,
+    "hash": "454a42083614999d4daf06344b41b26e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/e2e/remote_client_test.go": {
+    "mtime": 1778529888.365445,
+    "hash": "98b7a415b9a5cdf778d5841fbe26284d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/e2e/e2e_test.go": {
+    "mtime": 1778529888.365116,
+    "hash": "2ab4b20985802451d6c5b4d0a1d9e93d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/e2e/hooks_test.go": {
+    "mtime": 1778313566.3447487,
+    "hash": "91305c9ac54b10ab30a294d533b54487"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/e2e/federation_foundation_test.go": {
+    "mtime": 1778529888.3652914,
+    "hash": "7e70ab92256bc4f11fce6f2d03fb6239"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/2026-05-03-183056-look-over-the-project-in-the-current-directory-g.txt": {
+    "mtime": 1777854659.2999508,
+    "hash": "602bf1ff74b38c664696a8e68a6bd094"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/README.md": {
+    "mtime": 1778529888.3595026,
+    "hash": "66f145cb067883816902847140b0c731"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/AGENTS.md": {
+    "mtime": 1777843879.1362648,
+    "hash": "1c222a00ada103d11df7a3ebf8ddc3dd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/CLAUDE.md": {
+    "mtime": 1778529888.3593097,
+    "hash": "f893174825a128546963eacf7b472189"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/label-prompt-empty.txt": {
+    "mtime": 1778529888.3823898,
+    "hash": "f4b3a77d14d6d44922f51a928519b69b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-detail-split-resize-collapse.txt": {
+    "mtime": 1778529888.383073,
+    "hash": "94b3d845315b2db3dd4cb60871b3977b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-with-children.txt": {
+    "mtime": 1778529888.382119,
+    "hash": "ff0ae985efeb9e236c2e3bb5da9387cf"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-with-filter-chips.txt": {
+    "mtime": 1778529888.3841107,
+    "hash": "122294a5842a0952c83cc4e64a037382"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-tree-auto-expanded-match.txt": {
+    "mtime": 1778529888.3834608,
+    "hash": "099a13e6791012d63353ecb05732cb38"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/label-prompt-loading.txt": {
+    "mtime": 1778529888.3825934,
+    "hash": "017e40a9833868234be285947ab0a95f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/empty-state.txt": {
+    "mtime": 1777843879.1632025,
+    "hash": "88919b44124eb0668ce019b4ed5dcafd"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-tree-collapsed.txt": {
+    "mtime": 1778529888.383557,
+    "hash": "17eb3ac2415ca085b5dbf8b5dd9879f9"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-with-labels.txt": {
+    "mtime": 1778529888.382295,
+    "hash": "2c4f0cb135e50c5139177fb65b4407f1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/narrow-terminal-hint.txt": {
+    "mtime": 1777924736.032224,
+    "hash": "d0b9d605b01bacb587bc767243b69ef1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-comments-tab.txt": {
+    "mtime": 1778529888.3812644,
+    "hash": "2ae3deced7b935337ce7a516837ecaf1"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-with-filter-chips-from-modal.txt": {
+    "mtime": 1778529888.3840182,
+    "hash": "c72a9f45e267cc07d172a56a7970733b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/filter-form-with-labels-axis.txt": {
+    "mtime": 1777843879.163327,
+    "hash": "9538ee6cecb990d54b83580dae472279"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-tree-expanded.txt": {
+    "mtime": 1778529888.3837237,
+    "hash": "1fb41dae242ad1e3da10167a8a10fe9f"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-children-focus.txt": {
+    "mtime": 1778529888.381174,
+    "hash": "5e796c698c0341ecf6010ddd6cdf0d45"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-events-tab.txt": {
+    "mtime": 1778529888.381836,
+    "hash": "cd97ca5e64a1e664aaea3830660b2219"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-document-empty.txt": {
+    "mtime": 1778529888.3814569,
+    "hash": "1ea34207358b1d08219f19112eafd061"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-document-narrow.txt": {
+    "mtime": 1778529888.3816268,
+    "hash": "79d1fb996863f5cf407d25c4d96733d5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/help-narrow.txt": {
+    "mtime": 1778313566.3592,
+    "hash": "8c47b35e61c20d6861aa59c794f1c70b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-empty-after-filter.txt": {
+    "mtime": 1778313566.3600187,
+    "hash": "f27d28c883638bcfe4a5f0e93b2d292b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-default-mixed-status.txt": {
+    "mtime": 1778529888.3828413,
+    "hash": "4831279a30a9a889fc6d028178cfcf7b"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/filter-form-all-axes.txt": {
+    "mtime": 1777843879.163265,
+    "hash": "041813cbcc74a02a3ec7f67881d63052"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/new-child-form.txt": {
+    "mtime": 1778529888.3841972,
+    "hash": "acc004b1cb22782305d3f7186d1ec569"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/new-issue-form-all-fields.txt": {
+    "mtime": 1777843879.1648135,
+    "hash": "b19bafdbfad19e37c84079d767ba9b2e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-tree-context-row.txt": {
+    "mtime": 1778529888.38364,
+    "hash": "b33b394acfd2451285a0a9f999e7f016"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/label-prompt-menu-open.txt": {
+    "mtime": 1778529888.3826718,
+    "hash": "630c5d5147dcf76f2bebf5e18f53291d"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-long-comments-list.txt": {
+    "mtime": 1778529888.3820274,
+    "hash": "81389df5fdec85632ed81a86849b1f76"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-links-tab.txt": {
+    "mtime": 1778529888.381934,
+    "hash": "6a5ab45e8d9d71d0cbbc9d48f0a0e549"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/help-wide.txt": {
+    "mtime": 1778313566.359288,
+    "hash": "3933e93e97d7da5ed55b88e92bcabd65"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-detail-split-focus-detail.txt": {
+    "mtime": 1778529888.3829646,
+    "hash": "9f8358e85dba246154305471fa07ec09"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-scroll-indicator.txt": {
+    "mtime": 1778529888.3832808,
+    "hash": "da2c89fd09c5656a6a5940a1f25c0921"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-document-markdown.txt": {
+    "mtime": 1778529888.381542,
+    "hash": "782554a930c60cdf3d0b0b60fec5810e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-document-wide-160x32.txt": {
+    "mtime": 1778529888.3817356,
+    "hash": "80c4a96c764b656180d303460e83e602"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/label-prompt-error.txt": {
+    "mtime": 1778529888.3824954,
+    "hash": "2c1627db7a52133d8c5f1bcb6f4b5c0e"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-search-bar-active.txt": {
+    "mtime": 1778529888.3833632,
+    "hash": "ccd023a65c4b8d79ba3389cc3aa98b23"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/label-prompt-scroll.txt": {
+    "mtime": 1778529888.382754,
+    "hash": "1ec379d26e9b587a9bf796c5d058e8da"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/quit-confirm-modal.txt": {
+    "mtime": 1778529888.3842783,
+    "hash": "89c2788e68964ca54d683f37ab9711d2"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-document-80x50.txt": {
+    "mtime": 1778529888.3813643,
+    "hash": "b4cb3c9563a760976b0415945c4910a4"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/detail-with-label-prompt.txt": {
+    "mtime": 1778529888.3822107,
+    "hash": "47f2e01222650374bf39710650fd3938"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-detail-split-wide.txt": {
+    "mtime": 1778529888.383186,
+    "hash": "a836534e9c99030d08b053614a89ec02"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/internal/tui/testdata/golden/list-tree-no-color.txt": {
+    "mtime": 1778529888.383917,
+    "hash": "b33b394acfd2451285a0a9f999e7f016"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/docs/superpowers/plans/2026-05-07-kata-relationship-flags.md": {
+    "mtime": 1778313566.3442664,
+    "hash": "c7b3b06d886ff227a4b38593a6d07edb"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/docs/superpowers/specs/2026-05-07-kata-relationship-flags.md": {
+    "mtime": 1778313566.3446255,
+    "hash": "6b3799a1f782b7a72580f25331d74fd5"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/docs/superpowers/specs/2026-04-29-kata-shared-server-mode.md": {
+    "mtime": 1777843879.1438425,
+    "hash": "930d088bf5deb24a380115ab4e45ebcc"
+  },
+  "/Users/hughbrown/workspace/hughdbrown/kata/docs/superpowers/specs/2026-04-29-kata-design.md": {
+    "mtime": 1778313566.3445094,
+    "hash": "1e750e8c5df5f9246f9c855237185f92"
+  }
+}

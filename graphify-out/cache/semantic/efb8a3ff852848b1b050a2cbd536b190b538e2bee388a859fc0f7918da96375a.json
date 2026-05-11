@@ -1,0 +1,1 @@
+{"nodes": [{"id": "db_lookupidempotency", "label": "LookupIdempotency", "file_type": "code", "source_file": "internal/db/queries_idempotency.go"}], "edges": [{"source": "db_lookupidempotency", "target": "db_schema_sql", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "internal/db/queries_idempotency.go"}], "hyperedges": []}

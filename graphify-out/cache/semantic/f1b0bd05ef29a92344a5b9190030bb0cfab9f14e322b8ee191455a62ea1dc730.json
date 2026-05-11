@@ -1,0 +1,1 @@
+{"nodes": [{"id": "version_test_go", "label": "version_test", "file_type": "code", "source_file": "internal/version/version_test.go"}], "edges": [{"source": "version_test_go", "target": "version_versionfromvcs", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/version/version_test.go"}], "hyperedges": []}

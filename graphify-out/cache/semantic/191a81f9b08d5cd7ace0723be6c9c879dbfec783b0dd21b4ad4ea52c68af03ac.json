@@ -1,0 +1,1 @@
+{"nodes": [{"id": "scope_renderempty", "label": "renderEmpty", "file_type": "code", "source_file": "internal/tui/scope.go"}, {"id": "scope_rendertoonarrow", "label": "renderTooNarrow", "file_type": "code", "source_file": "internal/tui/scope.go"}], "edges": [], "hyperedges": []}

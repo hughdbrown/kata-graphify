@@ -1,0 +1,1 @@
+{"nodes": [{"id": "api_kataapi", "label": "KataAPI", "file_type": "code", "source_file": "internal/tui/api.go"}], "edges": [{"source": "api_kataapi", "target": "detail_detailapi", "relation": "implements", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "internal/tui/api.go"}], "hyperedges": []}

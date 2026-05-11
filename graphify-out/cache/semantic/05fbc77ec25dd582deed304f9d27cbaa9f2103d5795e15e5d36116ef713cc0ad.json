@@ -1,0 +1,1 @@
+{"nodes": [{"id": "init_newinitcmd", "label": "newInitCmd", "file_type": "code", "source_file": "cmd/kata/init.go"}], "edges": [], "hyperedges": []}

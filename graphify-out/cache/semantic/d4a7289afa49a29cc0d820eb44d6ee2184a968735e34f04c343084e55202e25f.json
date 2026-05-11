@@ -1,0 +1,1 @@
+{"nodes": [{"id": "hooks_config_loadstartup", "label": "LoadStartup", "file_type": "code", "source_file": "internal/hooks/config.go", "source_location": "144-146"}], "edges": [], "hyperedges": []}

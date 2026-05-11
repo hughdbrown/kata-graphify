@@ -1,0 +1,1 @@
+{"nodes": [{"id": "quickstart_newquickstartcmd", "label": "newQuickstartCmd", "file_type": "code", "source_file": "cmd/kata/quickstart.go"}], "edges": [{"source": "quickstart_newquickstartcmd", "target": "helpers_emitjson", "relation": "calls", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "cmd/kata/quickstart.go"}], "hyperedges": []}

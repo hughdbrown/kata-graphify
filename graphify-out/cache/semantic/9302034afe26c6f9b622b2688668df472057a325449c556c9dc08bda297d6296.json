@@ -1,0 +1,1 @@
+{"nodes": [{"id": "hooks_resolvers_makeprojectresolver", "label": "makeProjectResolver", "file_type": "code", "source_file": "cmd/kata/hooks_resolvers.go"}, {"id": "hooks_resolvers_makeissueresolver", "label": "makeIssueResolver", "file_type": "code", "source_file": "cmd/kata/hooks_resolvers.go"}], "edges": [], "hyperedges": []}

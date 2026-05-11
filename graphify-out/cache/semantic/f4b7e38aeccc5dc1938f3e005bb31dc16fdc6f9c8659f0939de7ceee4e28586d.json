@@ -1,0 +1,1 @@
+{"nodes": [{"id": "daemon_eventbroadcaster", "label": "EventBroadcaster", "file_type": "code", "source_file": "internal/daemon/broadcaster.go"}, {"id": "daemon_neweventbroadcaster", "label": "NewEventBroadcaster", "file_type": "code", "source_file": "internal/daemon/broadcaster.go"}], "edges": [], "hyperedges": []}
